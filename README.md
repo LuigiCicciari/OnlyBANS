@@ -278,7 +278,7 @@ Your copy only changes when you copy newer files to it. The version shows on the
 
 ## Status
 
-Version 1.3. [CHANGELOG.md](CHANGELOG.md) lists every change.
+Version 1.3.1. [CHANGELOG.md](CHANGELOG.md) lists every change.
 
 ## Privacy
 
